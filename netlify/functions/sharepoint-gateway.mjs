@@ -1,4 +1,5 @@
 import { createRemoteJWKSet, jwtVerify } from "jose";
+// Redeploy preview: restore Netlify preview after 30-day deployment retention (2026-12-20).
 const GUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const VALID_DOC_ID = /^(?:0[1-9]|1[01])-(?:0|[1-9][0-9]{0,2})$/;
 const ALLOWED_EXTENSIONS = new Set(["pdf","doc","docx","odt","xls","xlsx","csv","xml","txt","jpg","jpeg","png"]);
