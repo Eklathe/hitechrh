@@ -1,13 +1,52 @@
 ---
-layout: "../layouts/BaseLayout.astro"
-title: "Accueil - Hi-Tech RH"
+const title = "Portail clients sécurisé | HI-TECH RH";
+const description = "Espace de transmission documentaire RH et paie réservé aux interlocuteurs autorisés de HI-TECH RH.";
 ---
-<section class="py-12 text-center">
-  <h1 class="text-4xl font-bold text-gray-900">Hi-Tech RH</h1>
-  <p class="mt-4 text-lg text-gray-700">Externalisation RH, simplifiée et digitale.</p>
-</section>
-<section aria-labelledby="audit-title" style="max-width:760px;margin:28px auto 64px;padding:26px;border:1px solid #dbe5ee;border-radius:16px;background:#f3f9fa;text-align:center;font:16px/1.5 Arial,sans-serif;">
-  <h2 id="audit-title" style="font-size:24px;color:#16334d;margin:0 0 9px;">Préparer votre audit RH et paie</h2>
-  <p style="color:#486377;margin:0 0 20px;">Retrouvez la liste des pièces à communiquer, adaptée à votre entreprise ou au secteur BTP.</p>
-  <a href="/audit-rh-paie" style="display:inline-block;background:#087e9a;color:#fff;text-decoration:none;padding:12px 20px;border-radius:9px;font-weight:700;">Accéder au formulaire de collecte</a>
-</section>
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#153a55" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+    <style>
+      :root { color-scheme: light; font-family: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color: #17364b; background: #f5fafc; }
+      * { box-sizing: border-box; }
+      body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
+      header { background: white; border-bottom: 1px solid #dfeaf0; padding: 21px max(5vw, 22px); }
+      .brand { display: inline-flex; gap: 12px; align-items: center; font-weight: 850; letter-spacing: .04em; font-size: 1.1rem; text-decoration: none; color: #17364b; }
+      .badge { display: inline-grid; place-items: center; background: #127e96; color: white; border-radius: 12px; width: 43px; height: 43px; letter-spacing: 0; }
+      main { width: min(940px, calc(100% - 40px)); margin: auto; padding: 60px 0 82px; }
+      .eyebrow { color: #057c91; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; font-size: .79rem; }
+      h1 { font-size: clamp(2.2rem, 5vw, 3.75rem); line-height: 1.14; letter-spacing: -.035em; max-width: 760px; margin: 15px 0 20px; }
+      .lead { max-width: 680px; color: #526a78; font-size: clamp(1.05rem,2vw,1.22rem); line-height: 1.65; }
+      .card { margin-top: 40px; background: #fff; padding: clamp(24px, 5vw, 48px); border: 1px solid #dce8ee; border-radius: 20px; box-shadow: 0 18px 48px rgba(13,50,73,.07); }
+      h2 { font-size: 1.4rem; margin: 0 0 12px; }
+      .card p { color: #546a79; line-height: 1.7; margin: 0 0 26px; }
+      .button { display: inline-block; background: #087c97; color: #fff; text-decoration: none; border-radius: 12px; padding: 15px 23px; font-weight: 750; }
+      .button:hover,.button:focus-visible { background: #07657d; }
+      .help { margin-top: 25px; padding-left: 18px; border-left: 3px solid #77c6d3; color: #536978; line-height: 1.6; }
+      footer { padding: 26px max(5vw,22px); border-top: 1px solid #dfeaf0; color: #637887; font-size: .92rem; }
+      footer a { color: #087c97; font-weight: 650; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/" aria-label="HI-TECH RH, accueil du portail clients"><span class="badge" aria-hidden="true">RH</span> HI-TECH RH</a>
+    </header>
+    <main>
+      <p class="eyebrow">Espace documentaire clients</p>
+      <h1>Vos documents RH &amp; Paie, dans un espace dédié.</h1>
+      <p class="lead">Préparez vos documents pour un audit ou une reprise de dossier. L'identification Microsoft permet de rattacher chaque interlocuteur au dossier qui lui est attribué par HI-TECH RH.</p>
+      <section class="card" aria-labelledby="access-title">
+        <h2 id="access-title">Accéder à votre dossier</h2>
+        <p>Consultez la liste de pièces adaptée à votre entreprise, puis connectez-vous avec le compte Microsoft autorisé pour transmettre vos documents. Les dépôts sont activés uniquement après validation des autorisations.</p>
+        <a class="button" href="/audit-rh-paie">Accéder à l'espace documentaire &rarr;</a>
+      </section>
+      <p class="help">Votre accès n'est pas reconnu ? Contactez votre interlocuteur habituel chez HI-TECH RH afin de faire vérifier le rattachement de votre compte.</p>
+    </main>
+    <footer>Portail de collecte documentaire HI-TECH RH &mdash; <a href="https://hitechrh.fr/">Revenir au site principal</a></footer>
+  </body>
+</html>
